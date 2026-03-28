@@ -1,0 +1,78 @@
+{
+  "common": {
+    "search": "Search",
+    "cart": "Cart",
+    "wishlist": "Wishlist",
+    "addToCart": "Add to Cart",
+    "addToWishlist": "Add to Wishlist",
+    "removeFromWishlist": "Remove from Wishlist",
+    "buy": "Buy Now",
+    "price": "Price",
+    "rating": "Rating",
+    "category": "Category",
+    "description": "Description",
+    "details": "Details",
+    "checkout": "Checkout",
+    "continue": "Continue",
+    "cancel": "Cancel",
+    "success": "Success",
+    "error": "Error",
+    "empty": "Empty",
+    "loading": "Loading..."
+  },
+  "home": {
+    "title": "Memorea",
+    "subtitle": "Premium Canva Templates",
+    "searchPlaceholder": "Search templates...",
+    "allCategories": "All Categories",
+    "featuredProducts": "Featured Products"
+  },
+  "categories": {
+    "all": "All",
+    "social": "Social Media",
+    "resume": "Resume",
+    "presentation": "Presentation",
+    "document": "Document",
+    "marketing": "Marketing"
+  },
+  "cart": {
+    "title": "Shopping Cart",
+    "empty": "Your cart is empty",
+    "emptyDescription": "Start shopping to add items to your cart",
+    "subtotal": "Subtotal",
+    "total": "Total",
+    "remove": "Remove",
+    "quantity": "Quantity",
+    "checkout": "Proceed to Checkout"
+  },
+  "wishlist": {
+    "title": "My Wishlist",
+    "empty": "Your wishlist is empty",
+    "emptyDescription": "Save your favorite templates here",
+    "moveToCart": "Move to Cart"
+  },
+  "product": {
+    "viewDetails": "View Details",
+    "relatedProducts": "Related Products"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "personalInfo": "Personal Information",
+    "fullName": "Full Name",
+    "email": "Email",
+    "phone": "Phone Number",
+    "orderSummary": "Order Summary",
+    "placeOrder": "Place Order",
+    "backToCart": "Back to Cart"
+  },
+  "success": {
+    "title": "Order Successful!",
+    "description": "Thank you for your purchase. Your order has been processed.",
+    "orderNumber": "Order Number",
+    "accessTemplate": "Access Your Template",
+    "backToHome": "Back to Home"
+  },
+  "footer": {
+    "copyright": "© 2026 Memorea. All rights reserved."
+  }
+}

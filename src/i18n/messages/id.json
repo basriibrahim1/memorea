@@ -1,0 +1,78 @@
+{
+  "common": {
+    "search": "Cari",
+    "cart": "Keranjang",
+    "wishlist": "Favorit",
+    "addToCart": "Tambah ke Keranjang",
+    "addToWishlist": "Tambah ke Favorit",
+    "removeFromWishlist": "Hapus dari Favorit",
+    "buy": "Beli Sekarang",
+    "price": "Harga",
+    "rating": "Penilaian",
+    "category": "Kategori",
+    "description": "Deskripsi",
+    "details": "Detail",
+    "checkout": "Pembayaran",
+    "continue": "Lanjutkan",
+    "cancel": "Batal",
+    "success": "Berhasil",
+    "error": "Error",
+    "empty": "Kosong",
+    "loading": "Memuat..."
+  },
+  "home": {
+    "title": "Memorea",
+    "subtitle": "Template Canva Premium",
+    "searchPlaceholder": "Cari template...",
+    "allCategories": "Semua Kategori",
+    "featuredProducts": "Produk Unggulan"
+  },
+  "categories": {
+    "all": "Semua",
+    "social": "Media Sosial",
+    "resume": "Resume",
+    "presentation": "Presentasi",
+    "document": "Dokumen",
+    "marketing": "Pemasaran"
+  },
+  "cart": {
+    "title": "Keranjang Belanja",
+    "empty": "Keranjang Anda kosong",
+    "emptyDescription": "Mulai belanja untuk menambahkan item",
+    "subtotal": "Subtotal",
+    "total": "Total",
+    "remove": "Hapus",
+    "quantity": "Jumlah",
+    "checkout": "Lanjut ke Pembayaran"
+  },
+  "wishlist": {
+    "title": "Daftar Favorit",
+    "empty": "Daftar favorit Anda kosong",
+    "emptyDescription": "Simpan template favorit Anda di sini",
+    "moveToCart": "Pindah ke Keranjang"
+  },
+  "product": {
+    "viewDetails": "Lihat Detail",
+    "relatedProducts": "Produk Terkait"
+  },
+  "checkout": {
+    "title": "Pembayaran",
+    "personalInfo": "Informasi Pribadi",
+    "fullName": "Nama Lengkap",
+    "email": "Email",
+    "phone": "Nomor Telepon",
+    "orderSummary": "Ringkasan Pesanan",
+    "placeOrder": "Buat Pesanan",
+    "backToCart": "Kembali ke Keranjang"
+  },
+  "success": {
+    "title": "Pesanan Berhasil!",
+    "description": "Terima kasih atas pembelian Anda. Pesanan Anda telah diproses.",
+    "orderNumber": "Nomor Pesanan",
+    "accessTemplate": "Akses Template Anda",
+    "backToHome": "Kembali ke Beranda"
+  },
+  "footer": {
+    "copyright": "© 2026 Memorea. Hak cipta dilindungi."
+  }
+}
